@@ -1,0 +1,86 @@
+body{
+    padding: 0;
+    margin: 0;
+}
+
+.nav{
+    
+    font-size: x-large;
+    background-color: gray;
+    padding: 20px;
+    width: 100%;
+    margin-bottom: 30px;
+    
+}
+h1{
+    margin-left: 150px;
+    margin-bottom: 700px;
+}
+header p{
+    margin-left: 190px;
+    margin-bottom: 300px;
+}
+h2{
+    text-align: center;
+}
+
+p{
+    text-align: center;
+    font-style: italic;
+}
+.skills span{
+    box-shadow:3px;
+    background: gray;
+    border-radius: 25px;
+    color: white;
+    padding: 10px;
+    gap: 3px;
+    margin-left: 10px;
+    text-align: center;
+
+
+    
+}
+.skills span:hover{
+    background-color: black;
+    border-radius: 25px;
+}
+.hcf{
+    margin-left: 420px;
+    margin-top: 20px;
+}
+.ap{
+    margin-left: 450px;
+    margin-top: 30px;
+}
+.card2{
+    margin-left: 500px;
+    margin-bottom: 200px;
+}
+.card3{
+    margin-left: 800px;
+    margin-top: 300px;
+
+}
+.card1{
+    margin-left: 195px;
+    margin-top: 40px;
+} 
+
+.projects{
+    margin-left: 20px;
+}
+.con{
+    margin-left: 300px;
+    font-size: xx-large;
+    color: black;
+}
+
+
+
+
+
+
+
+
+
